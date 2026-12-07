@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "com.futinnova.visits",
+        "sha256_cert_fingerprints": ["D5:52:6D:F6:48:BF:43:AD:E5:8E:A2:AD:C1:D3:50:2D:BC:8F:15:0F:C5:03:66:67:99:CF:AD:91:FF:15:0F:0F"]
+      }
+    }]
